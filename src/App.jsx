@@ -5,7 +5,7 @@ function App() {
   return (
     <>
       <h1>Learn React</h1>
-      <p>This is a paragraph</p>
+      <p>I would love to learn React</p>
     </>
   )
 }
